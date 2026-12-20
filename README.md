@@ -126,8 +126,9 @@ that way unless the hashes are final, since those writes cannot be undone.
 
 ## Citation
 
-Hryc, J. (2026). Conformational Soft Hash: a compact binary representation of
-molecular conformers with a blockchain-based registry. ChemRxiv preprint.
+Hryc, J. (2026). Conformational Soft Hash (CSH): A Rotation-Invariant Molecular
+Fingerprint for Conformation-Sensitive Similarity Search and Blockchain-Based
+Conformational Registry. ChemRxiv preprint.
 https://doi.org/10.26434/chemrxiv.15001445
 
 ## Author
