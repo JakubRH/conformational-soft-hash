@@ -109,7 +109,6 @@ registry_records.csv        what was written on chain
 figure1_development.png     per-molecule results, development set
 figure2_validation.png      per-molecule results, validation set
 figure3_pipeline.png        the pipeline and the registry
-README_run.md               how to run the notebook
 ```
 
 ## Running it
@@ -125,12 +124,11 @@ Set `QUICK = False` and run sections 1 to 10; about 30 minutes. Section 11
 writes to a blockchain and is off by default (`REGISTER = False`); leave it
 that way unless the hashes are final, since those writes cannot be undone.
 
-See `README_run.md` for the details.
-
 ## Citation
 
 Hryc, J. (2026). Conformational Soft Hash: a compact binary representation of
 molecular conformers with a blockchain-based registry. ChemRxiv preprint.
+https://doi.org/10.26434/chemrxiv.15001445
 
 ## Author
 
